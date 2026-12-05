@@ -1,8 +1,8 @@
 #include "RedApi.h"
-#include "Config.h"
-#include "Estado.h"
-#include "ServoControl.h"
-#include "Almacenamiento.h"
+#include "../config/Config.h"
+#include "../core/Estado.h"
+#include "../actuators/ServoControl.h"
+#include "../storage/Almacenamiento.h"
 #include <WiFi.h>
 #include <WebServer.h>
 

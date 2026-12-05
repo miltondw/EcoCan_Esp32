@@ -1,5 +1,5 @@
 #pragma once
-#include "Estado.h"
+#include "../core/Estado.h"
 void iniciarServo();
 bool comenzarCiclo(TipoCiclo tipo);
 void actualizarServo();

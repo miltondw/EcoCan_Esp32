@@ -1,9 +1,9 @@
 #include "Consola.h"
-#include "Config.h"
-#include "Estado.h"
-#include "Almacenamiento.h"
-#include "ServoControl.h"
-#include "RedApi.h"
+#include "../config/Config.h"
+#include "../core/Estado.h"
+#include "../storage/Almacenamiento.h"
+#include "../actuators/ServoControl.h"
+#include "../network/RedApi.h"
 
 void revisarSerial() {
   static unsigned long ultimaImpresion = 0;

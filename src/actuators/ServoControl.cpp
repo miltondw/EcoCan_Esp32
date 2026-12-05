@@ -1,7 +1,7 @@
 #include "ServoControl.h"
-#include "Config.h"
-#include "Estado.h"
-#include "Almacenamiento.h"
+#include "../config/Config.h"
+#include "../core/Estado.h"
+#include "../storage/Almacenamiento.h"
 #include <ESP32Servo.h>
 
 static Servo servo;

@@ -4,13 +4,13 @@
   Mantiene API para Next.js: /status, /config, /dispensar, /prueba, /reiniciar.
   ATENCION: pruebas del servo sin paleta ni croquetas hasta calibrar.
 */
-#include "Config.h"
-#include "Estado.h"
-#include "Almacenamiento.h"
-#include "Sensores.h"
-#include "ServoControl.h"
-#include "RedApi.h"
-#include "Consola.h"
+#include "src/config/Config.h"
+#include "src/core/Estado.h"
+#include "src/storage/Almacenamiento.h"
+#include "src/sensors/Sensores.h"
+#include "src/actuators/ServoControl.h"
+#include "src/network/RedApi.h"
+#include "src/console/Consola.h"
 
 void setup() {
   Serial.begin(115200);

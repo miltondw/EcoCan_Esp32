@@ -1,6 +1,6 @@
 #pragma once
 #include <Arduino.h>
-#include "Config.h"
+#include "../config/Config.h"
 
 struct Ajustes {
   int cerradoUs = EcoConfig::SERVO_CERRADO_US;

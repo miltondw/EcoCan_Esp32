@@ -1,6 +1,6 @@
 #include "Almacenamiento.h"
-#include "Config.h"
-#include "Estado.h"
+#include "../config/Config.h"
+#include "../core/Estado.h"
 #include <Preferences.h>
 
 static Preferences prefs;

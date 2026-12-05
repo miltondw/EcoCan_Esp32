@@ -48,7 +48,7 @@ namespace EcoConfig {
   constexpr uint8_t AP_MAX_CLIENTES = 8;
   // El ESP32 usa IP fija 192.168.4.1 en modo AP.
 
-  // REEMPLAZAR POR UNA CLAVE PRIVADA Y COLOCAR LA MISMA EN .env.local
+  // Configurar localmente y usar el mismo valor en .env.local.
   // ECOCAN_DEVICE_KEY=<esta misma clave>
   constexpr char API_KEY[] = "";
 }

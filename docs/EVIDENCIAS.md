@@ -31,3 +31,12 @@ Conjunto mecánico de dosificación basado en una paleta de acrílico accionada 
 El **Instituto Técnico Industrial Lucio Pabón Núñez** colaboró con la construcción de la estructura de aluminio. **Tecnoparque Ocaña** facilitó espacios, herramientas y orientación técnica.
 
 **Pendiente de respaldar con evidencia:** ajuste definitivo del cierre de la paleta, pruebas repetidas sin obstrucciones, calibración de los depósitos, conteo con objetos físicos y funcionamiento integrado con la plataforma web.
+
+
+## Presentación de EcoCan en la feria UFPSO
+
+![Socialización de EcoCan durante la Feria de Ingeniería de Sistemas de la UFPSO](images/feria-ufpso-ecocan.webp)
+
+Fotografía de la presentación pública del proyecto en la Feria de Ingeniería de Sistemas de la **Universidad Francisco de Paula Santander Ocaña**. La imagen fue aportada por el equipo y solo se corrigieron orientación y contraste leve; registra la socialización, no una medición de desempeño del sistema.
+
+[Volver al README del firmware](../README.md).

@@ -26,6 +26,7 @@ Este repositorio contiene el firmware de la **Fase 2**; no incluye el código de
 - [Integración con EcoCanWeb](#integración-con-ecocanweb)
 - [Seguridad](#seguridad)
 - [Pruebas, limitaciones y trabajo pendiente](#pruebas-limitaciones-y-trabajo-pendiente)
+- [Presentación en la Feria de Ingeniería de Sistemas UFPSO](#presentación-en-la-feria-de-ingeniería-de-sistemas-ufpso)
 - [Reconocimientos](#reconocimientos)
 - [Enlaces relacionados](#enlaces-relacionados)
 
@@ -41,7 +42,7 @@ El prototipo detecta **presencia**, no clasifica materiales. No debe presentarse
 
 ## Prototipo y material gráfico
 
-No hay fotografías ni esquemas eléctricos del prototipo físico incluidos en este repositorio. Para completar la presentación, se recomienda añadir fotografías propias del conjunto, el cableado y el mecanismo, además de un esquema revisado contra el montaje real.
+Las fotografías del gabinete de aluminio, el interior, la tolva y la paleta de acrílico están organizadas en la **[galería de evidencias del montaje](docs/EVIDENCIAS.md)**. Se incluye también una fotografía de la socialización de EcoCan en la UFPSO. Estas imágenes muestran la construcción y la presentación pública, pero no sustituyen ensayos funcionales ni un esquema eléctrico revisado contra el montaje real.
 
 ## Funcionamiento general
 
@@ -229,7 +230,7 @@ Las rutas `/config`, `/dispensar`, `/prueba` y `/reiniciar` pueden responder `40
 
 El firmware expone la API local descrita arriba para que [EcoCanWeb](https://github.com/miltondw/EcoCanWeb) pueda consultar el estado y solicitar operaciones. La integración necesita la dirección local alcanzable del ESP32, las rutas/métodos documentados y la cabecera `X-EcoCan-Key`.
 
-El ejemplo de configuración del panel define `ECOCAN_DEVICE_URL` como la URL base del ESP32 y `ECOCAN_DEVICE_KEY` como la misma clave configurada en el firmware. En modo AP, la URL base actual es `http://192.168.4.1`; en modo estación, utiliza la IP que informa el Monitor Serie. Consulta [`EcoCanWeb/.env.local.example`](https://github.com/miltondw/EcoCanWeb/blob/master/.env.local.example) y crea un `.env.local` local, sin subirlo al repositorio.
+El ejemplo de configuración del panel define `ECOCAN_DEVICE_URL` como la URL base del ESP32 y `ECOCAN_DEVICE_KEY` como la misma clave configurada en el firmware. En modo AP, la URL base actual es `http://192.168.4.1`; en modo estación, utiliza la IP que informa el Monitor Serie. Consulta [`EcoCanWeb/.env.local.example`](https://github.com/miltondw/EcoCanWeb/blob/main/.env.local.example) y crea un `.env.local` local, sin subirlo al repositorio.
 
 Mantén la clave exclusivamente en el servidor de Next.js: no la publiques en el navegador ni uses un prefijo de variable que la exponga al cliente. La conectividad entre el navegador, Next.js y el punto de acceso depende del despliegue y debe probarse en la red real.
 
@@ -245,7 +246,7 @@ Mantén la clave exclusivamente en el servidor de Next.js: no la publiques en el
 
 La documentación describe el código de esta revisión; no implica que se hayan validado todas las condiciones con el prototipo físico.
 
-- No hay fotografías, esquema eléctrico, lista de materiales con referencias exactas ni identificación del modelo de placa/sensores en este repositorio.
+- Se dispone de una [galería de evidencias fotográficas del montaje](docs/EVIDENCIAS.md); todavía hacen falta un esquema eléctrico verificado, una lista de materiales con referencias exactas y documentación completa del modelo de placa y sensores.
 - No se ha documentado una prueba reproducible de alimentación, niveles lógicos, alcance ultrasónico, conteo con objetos reales, rendimiento bajo carga ni dispensación repetida.
 - El FC-51 detecta presencia: no identifica PET ni diferencia una botella de otros objetos.
 - Los ultrasonidos estiman nivel a partir de distancia: no miden peso ni cantidad exacta.
@@ -257,6 +258,16 @@ La documentación describe el código de esta revisión; no implica que se hayan
 - La clave API está sin configurar en el código actual y una credencial de AP está expuesta en la configuración versionada; véase [Seguridad](#seguridad).
 
 Para una versión de exposición final, añadir fotos propias con consentimiento, esquema eléctrico revisado, tabla real de alimentación y un protocolo de pruebas con resultados y condiciones reproducibles.
+
+## Presentación en la Feria de Ingeniería de Sistemas UFPSO
+
+EcoCan fue presentado y explicado públicamente durante la Feria de Ingeniería de Sistemas de la **Universidad Francisco de Paula Santander Ocaña (UFPSO)**, como parte de la socialización de su propuesta de reciclaje y alimentación canina.
+
+![Presentación del proyecto EcoCan durante la feria de ingeniería UFPSO](docs/images/feria-ufpso-ecocan.webp)
+
+*Fotografía aportada por el equipo; se corrigió la orientación y se aplicó un ajuste leve de contraste, sin alterar el contenido de la escena. La imagen registra una actividad de divulgación y no es evidencia de una prueba funcional.*
+
+Las etapas de construcción se muestran por separado en la [galería de evidencias del prototipo](docs/EVIDENCIAS.md).
 
 ## Reconocimientos
 

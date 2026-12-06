@@ -4,7 +4,16 @@
 
 EcoCan es un prototipo educativo basado en ESP32. Detecta el paso de objetos, acumula detecciones para iniciar ciclos de dosificación y estima por distancia los niveles de dos depósitos. Su firmware modular ofrece una API HTTP para integrarse con un panel web.
 
-> **Panel web:** [EcoCanWeb](https://github.com/miltondw/EcoCanWeb)
+<p align="center">
+  <img src="docs/images/prototipo-estructura-aluminio.webp" alt="Prototipo EcoCan con estructura de aluminio" width="820">
+</p>
+
+La propuesta acerca la automatización y la programación embebida a problemas cotidianos de reciclaje y alimentación canina. Su objetivo social y ambiental es promover la recolección de envases y generar una experiencia educativa más participativa, sin presentar al prototipo como un sistema certificado de clasificación o medición.
+
+**Tecnologías:** ESP32, Arduino/C++, sensores infrarrojo y ultrasónicos, servomotor, biblioteca ESP32Servo, API HTTP sobre Wi-Fi y almacenamiento local NVS (`Preferences`). El panel web complementario se desarrolla con Next.js y se integra mediante una API local.
+
+- **Panel web:** [EcoCanWeb](https://github.com/miltondw/EcoCanWeb)
+- **Galería fotográfica:** [Evidencias del prototipo](docs/EVIDENCIAS.md)
 
 Este repositorio contiene el firmware de la **Fase 2**; no incluye el código del panel ni documentación que sustituya las pruebas del prototipo físico.
 
@@ -26,7 +35,7 @@ Este repositorio contiene el firmware de la **Fase 2**; no incluye el código de
 - [Integración con EcoCanWeb](#integración-con-ecocanweb)
 - [Seguridad](#seguridad)
 - [Pruebas, limitaciones y trabajo pendiente](#pruebas-limitaciones-y-trabajo-pendiente)
-- [Presentación en la Feria de Ingeniería de Sistemas UFPSO](#presentación-en-la-feria-de-ingeniería-de-sistemas-ufpso)
+- [EcoCan en la Feria de Ingeniería de Sistemas de la UFPSO](#ecocan-en-la-feria-de-ingeniería-de-sistemas-de-la-ufpso)
 - [Reconocimientos](#reconocimientos)
 - [Enlaces relacionados](#enlaces-relacionados)
 
@@ -257,15 +266,17 @@ La documentación describe el código de esta revisión; no implica que se hayan
 - La seguridad eléctrica de señales depende del modelo y tensión de alimentación de los sensores; se deben medir/verificar antes de conectar al ESP32.
 - La clave API está sin configurar en el código actual y una credencial de AP está expuesta en la configuración versionada; véase [Seguridad](#seguridad).
 
-Para una versión de exposición final, añadir fotos propias con consentimiento, esquema eléctrico revisado, tabla real de alimentación y un protocolo de pruebas con resultados y condiciones reproducibles.
+Para fortalecer la documentación de una exposición final, añadir un esquema eléctrico revisado, una tabla real de alimentación y un protocolo de pruebas con resultados y condiciones reproducibles.
 
-## Presentación en la Feria de Ingeniería de Sistemas UFPSO
+## EcoCan en la Feria de Ingeniería de Sistemas de la UFPSO
 
-EcoCan fue presentado y explicado públicamente durante la Feria de Ingeniería de Sistemas de la **Universidad Francisco de Paula Santander Ocaña (UFPSO)**, como parte de la socialización de su propuesta de reciclaje y alimentación canina.
+EcoCan fue presentado durante la Feria de Ingeniería de Sistemas de la **Universidad Francisco de Paula Santander Ocaña**. En la actividad se socializó la propuesta de reciclaje y alimentación canina, junto con la automatización del prototipo y la integración entre electrónica y software.
 
-![Presentación del proyecto EcoCan durante la feria de ingeniería UFPSO](docs/images/feria-ufpso-ecocan.webp)
+<p align="center">
+  <img src="docs/images/feria-ufpso-ecocan.webp" alt="Presentación editada de EcoCan en la Feria de Ingeniería de Sistemas de la UFPSO" width="820">
+</p>
 
-*Fotografía aportada por el equipo; se corrigió la orientación y se aplicó un ajuste leve de contraste, sin alterar el contenido de la escena. La imagen registra una actividad de divulgación y no es evidencia de una prueba funcional.*
+*Fotografía editada para documentación: se corrigió su orientación y presentación visual mediante ajustes de edición. La imagen registra una actividad de divulgación y no constituye una prueba del funcionamiento electrónico.*
 
 Las etapas de construcción se muestran por separado en la [galería de evidencias del prototipo](docs/EVIDENCIAS.md).
 
